@@ -1,0 +1,11 @@
+.editor :global(.entry) {
+  align-items: end;
+}
+.editor b {
+  align-self: center;
+}
+@media (max-width: 900px) {
+  .editor :global(.entry) b {
+    flex-basis: 100%;
+  }
+}

@@ -1,0 +1,119 @@
+.field {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  min-width: 0;
+}
+.field label {
+  font-size: 16px;
+  letter-spacing: -0.016em;
+  color: var(--label);
+  cursor: text;
+}
+.control {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  max-width: 100%;
+  margin-left: auto;
+  font-size: 23px;
+  font-weight: 480;
+  line-height: 1.3;
+}
+.control input {
+  width: 9em;
+  height: 36px;
+  background: transparent;
+  border: 0;
+  text-align: right;
+  font-size: inherit;
+  letter-spacing: -0.015em;
+  padding: 0;
+  outline: none;
+  border-radius: 3px;
+}
+.control input.long {
+  width: 10em;
+}
+.control input:focus-visible {
+  box-shadow: 0 0 0 2px #8c919a;
+}
+.control span {
+  white-space: nowrap;
+  flex: none;
+  letter-spacing: -0.04em;
+}
+.field input[type='range'] {
+  appearance: none;
+  height: 26px;
+  width: 100%;
+  margin: 0;
+  cursor: pointer;
+  background: transparent;
+  flex-basis: 100%;
+}
+.field input[type='range']::-webkit-slider-runnable-track {
+  height: 2px;
+  background: linear-gradient(to right, var(--accent) var(--progress), var(--track) var(--progress));
+  border-radius: 2px;
+}
+.field input[type='range']::-moz-range-track {
+  height: 2px;
+  background: linear-gradient(to right, var(--accent) var(--progress), var(--track) var(--progress));
+  border-radius: 2px;
+}
+.field input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  border: 0;
+  background: var(--accent);
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  margin-top: -6.5px;
+}
+.field input[type='range']::-moz-range-thumb {
+  border: 0;
+  background: var(--accent);
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+}
+@media (max-width: 1100px) {
+  .control {
+    font-size: 21px;
+  }
+  .control input {
+    width: 7em;
+  }
+  .field label {
+    font-size: 15px;
+  }
+}
+@media (max-width: 560px) {
+  .field {
+    gap: 0 6px;
+  }
+  .field label {
+    font-size: 14px;
+  }
+  .control {
+    font-size: 18px;
+    gap: 4px;
+  }
+  .control input {
+    width: 6.25em;
+  }
+}
+@media (max-width: 370px) {
+  .field label {
+    font-size: 13px;
+  }
+  .control {
+    font-size: 17px;
+  }
+  .control input {
+    width: 5.65em;
+  }
+}

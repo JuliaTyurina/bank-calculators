@@ -1,0 +1,15 @@
+.dialog {
+  width: min(92vw, 460px);
+}
+.dialog::backdrop {
+  background: #050507b3;
+}
+.dialog pre {
+  white-space: pre-wrap;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.dialog form button {
+  width: 100%;
+}

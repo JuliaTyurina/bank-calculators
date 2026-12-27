@@ -1,0 +1,27 @@
+.admin {
+  display: grid;
+  gap: 24px;
+}
+.admin > :global(.row) {
+  min-width: 0;
+}
+.admin h1 {
+  font-size: clamp(28px, 3.5vw, 46px);
+}
+.admin section > :global(.row):first-child {
+  margin-bottom: 20px;
+}
+@media (max-width: 560px) {
+  .admin :global(.entry) b {
+    flex-basis: 100%;
+  }
+  .admin :global(.entry) label {
+    flex-basis: 100%;
+  }
+  .admin :global(.row) {
+    gap: 8px;
+  }
+  .admin h1 {
+    font-size: 25px;
+  }
+}

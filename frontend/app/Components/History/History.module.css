@@ -1,0 +1,12 @@
+.history details {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+.history summary {
+  cursor: pointer;
+  font-weight: 520;
+}
+.history details dl {
+  max-width: 580px;
+  padding-top: 14px;
+}
